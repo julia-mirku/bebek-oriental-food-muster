@@ -482,7 +482,7 @@ button.rb{cursor:pointer}
 .tdlg .tp{min-height:0;padding:16px 20px 18px;border-radius:2px;max-height:82vh;overflow:auto;-webkit-mask:none;mask:none;background:linear-gradient(178deg,#ECD6AE,#E1C596 55%,#D8B884)}
 .tdlg .tp::before{display:none}
 .tdlg blockquote{display:block!important;-webkit-line-clamp:unset!important;margin:10px 0 4px;font-size:16px;line-height:1.55;white-space:pre-line}
-.tdlg .tdx:focus{outline:none}
+.tdlg .tdx:focus:not(:focus-visible){outline:none}
 .tdlg .tdx{position:absolute;z-index:3;right:8px;top:6px;width:40px;height:40px;border:0;background:none;font-size:28px;line-height:1;color:var(--soot);cursor:pointer}
 .tdlg figcaption{padding:0 40px 0 0;min-height:0;order:0}
 .tlogo{display:block;width:84px;height:auto;margin:4px auto 0;opacity:.5;filter:brightness(.5) saturate(.7);mix-blend-mode:multiply}
@@ -627,6 +627,7 @@ html.neu .chip[aria-pressed="true"]{background:#FBF1DC;border-color:var(--terra)
 @media (hover:hover){html.neu .chip:hover{transform:translateY(-2px)}}
 .tfilter{margin:10px 0 0;font-size:15px;color:var(--muted)}
 .tfilter button{all:unset;cursor:pointer;font-weight:700;color:var(--terra);text-decoration:underline;text-underline-offset:3px;margin-left:6px}
+.bau .wahl button:focus-visible,.tfilter button:focus-visible{outline:2.5px solid var(--terra);outline-offset:2px}
 .tuete[hidden]{display:none!important}
 /* 7 Schärfe */
 .chili{display:none;gap:3px;margin-left:10px;vertical-align:-3px}
